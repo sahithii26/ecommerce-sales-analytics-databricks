@@ -124,6 +124,9 @@ The Databricks dashboard provides insights into:
 - Azure cloud storage integration
 - Automated data quality checks
 - CI/CD integration
+- ## Dashboard Preview
+
+![E-Commerce Sales Analytics Dashboard](dashboard.png)
 
 ## Author
 
